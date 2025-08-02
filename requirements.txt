@@ -1,0 +1,10 @@
+streamlit
+langchain==0.1.20
+langchain-community==0.0.38
+langchain-cohere==0.1.9
+chromadb
+pdfplumber
+pandas
+numpy
+pyyaml
+cohere==4.57
